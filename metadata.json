@@ -1,0 +1,5 @@
+{
+  "name": "Mona Megistus Prompt Alchemist",
+  "description": "A web application to craft and structure prompts for an AI persona, Mona Megistus, an astrologer. Users can define context, provide input/output examples, and set a main prompt, then get a structured JSON output for AI Studio.",
+  "requestFramePermissions": []
+}
